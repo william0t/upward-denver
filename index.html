@@ -73,302 +73,82 @@
           "url": "https://upwarddenver.com/#rsvp",
           "validFrom": "2026-12-16T00:00:00-07:00"
         }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Upward Denver for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "People early in their careers, mostly in their 20s and early 30s, in any industry. New to Denver or born here, first job or third, you'll fit in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing. Upward is free to attend. You pay for your own drinks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to bring someone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Most people come solo. Find one of the hosts when you get there and we'll introduce you to a few people. If you want to bring a friend, go for it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I wear?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Whatever you wore to work. Most people come straight from the office, so anything from jeans to a suit is normal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I promote my business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tell people what you do, but don't pitch. Our one rule is no soliciting or hard selling, because nobody wants to be sold to at a happy hour."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a speaker every month?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not every month. Some months have a 20-minute fireside chat with a Denver professional, and others are just a social. Each event listing says which one it is."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do I park?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Street parking around RiNo can fill up after work, so give yourself a few extra minutes or grab a rideshare. Each event listing has the exact address."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I hear about the next one?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RSVP on this page and we'll send you new dates and speakers. You can also join our Meetup group. We meet the last Wednesday of every month."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
 
 
-  <style>
-    @font-face {
-      font-family: 'Archivo';
-      font-style: normal;
-      font-weight: 100 900;
-      font-stretch: 62% 125%;
-      font-display: swap;
-      src: url('/assets/fonts/archivo-latin.woff2') format('woff2');
-    }
-
-    :root {
-      --ink: #26313A;
-      --slate: #3F4F59;
-      --coral: #EC6251;
-      --ember: #C2412F;
-      --ember-dark: #A83524;
-      --sky: #E9EFF3;
-      --frost: #C9D4DC;
-      --paper: #FFFFFF;
-      --muted: #5B6B76;
-      --line: #D3DCE2;
-      --wide: 125%;
-      --shell: 1160px;
-      --gutter: clamp(20px, 5vw, 48px);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
-      font-size: 1.0625rem;
-      line-height: 1.6;
-      color: var(--slate);
-      background: var(--paper);
-    }
-    img { max-width: 100%; height: auto; display: block; }
-    a { color: var(--ember); }
-    a:hover { color: var(--ember-dark); }
-    h1, h2, h3 {
-      font-stretch: var(--wide);
-      color: var(--ink);
-      line-height: 1.05;
-      margin: 0;
-      letter-spacing: -0.01em;
-    }
-    h1 { font-weight: 850; font-size: clamp(2.3rem, 5.4vw, 4.25rem); font-stretch: 112%; }
-    h2 { font-weight: 800; font-size: clamp(1.9rem, 3.8vw, 2.9rem); }
-    h3 { font-weight: 750; font-size: 1.25rem; line-height: 1.2; }
-    p { margin: 0; max-width: 62ch; }
-    :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 2px; }
-    .shell { max-width: var(--shell); margin: 0 auto; padding: 0 var(--gutter); }
-    .skip {
-      position: absolute; left: -999px; top: 8px; z-index: 200;
-      background: var(--ink); color: var(--paper); padding: 10px 16px;
-    }
-    .skip:focus { left: 8px; color: var(--paper); }
-
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center;
-      min-height: 48px; padding: 0 26px;
-      font: inherit; font-weight: 700; font-size: 1rem; letter-spacing: 0.01em;
-      border-radius: 4px; border: 2px solid transparent;
-      text-decoration: none; cursor: pointer;
-      transition: background-color .15s ease, color .15s ease, border-color .15s ease;
-    }
-    .btn-primary { background: var(--ember); color: var(--paper); }
-    .btn-primary:hover { background: var(--ember-dark); color: var(--paper); }
-    .btn-ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
-    .btn-ghost:hover { background: var(--ink); color: var(--paper); }
-    .btn-light { background: var(--paper); color: var(--ink); }
-    .btn-light:hover { background: var(--sky); color: var(--ink); }
-
-    /* Header */
-    .site-header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(255,255,255,0.96);
-      border-bottom: 1px solid var(--line);
-    }
-    .site-header .shell { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
-    .brand img { width: 46px; height: auto; }
-    .brand span { font-stretch: var(--wide); font-weight: 800; font-size: 1.05rem; letter-spacing: 0.01em; }
-    .brand span b { color: var(--ember); font-weight: 800; }
-    .site-nav { display: flex; align-items: center; gap: 28px; }
-    .site-nav a { color: var(--slate); text-decoration: none; font-weight: 550; font-size: 0.95rem; }
-    .site-nav a:hover { color: var(--ink); }
-    .site-nav .btn { min-height: 42px; padding: 0 18px; font-size: 0.95rem; color: var(--paper); }
-
-    /* Hero */
-    .hero { position: relative; padding: clamp(40px, 7vw, 88px) 0 0; overflow: hidden; }
-    .hero-grid {
-      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-      gap: clamp(32px, 5vw, 64px); align-items: start;
-    }
-    .hero-copy p.lede { margin-top: 24px; font-size: 1.2rem; color: var(--slate); max-width: 34rem; }
-    .hero-copy p.small { margin-top: 12px; font-size: 0.98rem; color: var(--muted); }
-
-    .next-up {
-      margin-top: 36px;
-      display: grid; grid-template-columns: auto 1fr; gap: 0 24px;
-      border-top: 3px solid var(--ink);
-      padding-top: 20px;
-      max-width: 34rem;
-    }
-    .next-up .day {
-      grid-row: span 4;
-      font-stretch: var(--wide); font-weight: 900; color: var(--coral);
-      font-size: clamp(4.4rem, 9vw, 6.2rem); line-height: 0.85;
-    }
-    .next-up .when { font-stretch: var(--wide); font-weight: 800; color: var(--ink); font-size: 1.35rem; line-height: 1.15; }
-    .next-up .time { font-weight: 600; color: var(--ink); margin-top: 4px; }
-    .next-up .where { margin-top: 6px; color: var(--slate); }
-    .next-up .where span { display: block; color: var(--muted); font-size: 0.95rem; }
-    .next-up .actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
-    .cal-alt { grid-column: 1 / -1; margin-top: 12px; font-size: 0.92rem; color: var(--muted); }
-
-    .hero-art { position: relative; margin-top: clamp(96px, 11vw, 150px); }
-    .hero-rays {
-      position: absolute; left: 50%; bottom: calc(100% - 120px);
-      width: 122%; height: auto; transform: translateX(-50%);
-      z-index: 0; pointer-events: none;
-    }
-    .hero-photo {
-      position: relative; z-index: 1;
-      aspect-ratio: 4 / 5;
-      clip-path: polygon(0% 16%, 9% 9%, 15% 14%, 26% 3%, 34% 12%, 42% 6%, 50% 0%, 58% 8%, 66% 4%, 75% 13%, 84% 5%, 92% 11%, 100% 6%, 100% 100%, 0% 100%);
-      background: var(--ink);
-    }
-    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; }
-
-    .ridge { display: block; width: 100%; height: auto; }
-    .ridge-hero { margin-top: -2px; position: relative; z-index: 2; }
-
-    /* Numbers strip */
-    .numbers { background: var(--ink); color: var(--frost); padding: 28px 0 30px; }
-    .numbers .shell { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-    .numbers div { display: flex; align-items: baseline; gap: 12px; }
-    .numbers strong { font-stretch: var(--wide); font-weight: 850; font-size: 2.2rem; color: var(--paper); line-height: 1; }
-    .numbers span { font-size: 0.98rem; line-height: 1.35; }
-
-    /* About */
-    .about { padding: clamp(64px, 9vw, 112px) 0; }
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px); }
-    .about-grid p + p { margin-top: 18px; }
-    .about h2 { max-width: 14ch; }
-    .rule {
-      margin-top: 32px; padding: 22px 24px;
-      background: var(--sky);
-      border-left: 6px solid var(--coral);
-    }
-    .rule h3 { font-size: 1.1rem; }
-    .rule p { margin-top: 8px; }
-
-    .night h2 { margin-bottom: 8px; }
-    .night-list { list-style: none; padding: 0; margin: 28px 0 0; }
-    .night-list li {
-      display: grid; grid-template-columns: 8.5rem 1fr; gap: 20px;
-      padding: 18px 0; border-top: 1px solid var(--line);
-    }
-    .night-list li:last-child { border-bottom: 1px solid var(--line); }
-    .night-list .t { font-stretch: var(--wide); font-weight: 800; color: var(--ember); font-size: 1rem; line-height: 1.4; }
-    .night-list h3 { font-size: 1.1rem; }
-    .night-list p { margin-top: 4px; font-size: 1rem; }
-
-    /* Dates */
-    .dates { background: var(--sky); padding: clamp(64px, 9vw, 104px) 0; }
-    .dates-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; }
-    .dates-head p { margin-top: 12px; }
-    .cal {
-      list-style: none; margin: 40px 0 0; padding: 0;
-      display: grid; grid-template-columns: repeat(6, 1fr);
-      border-top: 2px solid var(--ink); border-left: 1px solid var(--line);
-      background: var(--paper);
-    }
-    .cal li {
-      padding: 18px 16px 20px;
-      border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
-      display: flex; flex-direction: column; gap: 2px;
-    }
-    .cal .m { font-weight: 650; color: var(--ink); }
-    .cal .d { font-stretch: var(--wide); font-weight: 900; font-size: 3rem; line-height: 1; color: var(--ink); }
-    .cal .w { font-size: 0.9rem; color: var(--muted); }
-    .cal li.is-next { background: var(--ink); }
-    .cal li.is-next .m, .cal li.is-next .d { color: var(--paper); }
-    .cal li.is-next .w { color: var(--frost); }
-    .cal li.is-next .d { color: var(--coral); }
-    .dates-note { margin-top: 20px; font-size: 0.98rem; }
-
-    /* Speakers */
-    .speakers { padding: clamp(64px, 9vw, 112px) 0; }
-    .speakers-grid { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 48px); }
-    .speaker img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 2px; }
-    .speaker .when { margin-top: 18px; font-weight: 650; color: var(--ember); font-size: 0.95rem; }
-    .speaker h3 { margin-top: 4px; }
-    .speaker .role { margin-top: 4px; color: var(--ink); font-weight: 550; }
-    .speaker p.desc { margin-top: 12px; font-size: 1rem; }
-    .speaker .more { display: inline-block; margin-top: 12px; font-weight: 650; font-size: 0.95rem; }
-    .pitch {
-      background: var(--ink); color: var(--frost);
-      padding: 32px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;
-      clip-path: polygon(0 24px, 18% 0, 33% 18px, 52% 0, 70% 22px, 86% 4px, 100% 18px, 100% 100%, 0 100%);
-      padding-top: 56px;
-      align-self: start;
-    }
-    .pitch h3 { color: var(--paper); font-size: 1.6rem; }
-    .pitch p { margin-top: 12px; font-size: 1rem; }
-    .pitch .btn { align-self: start; }
-
-    /* Photos */
-    .photos { padding: 0 0 clamp(64px, 9vw, 112px); }
-    .photos h2 { margin-bottom: 32px; }
-    .photo-row { display: grid; grid-template-columns: 1.15fr 0.85fr 1fr 1fr; gap: 12px; }
-    .photo-row img { width: 100%; height: clamp(220px, 28vw, 360px); object-fit: cover; }
-
-    /* Hosts */
-    .hosts { background: var(--sky); padding: clamp(64px, 9vw, 104px) 0; }
-    .hosts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
-    .hosts img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 120px 2px 2px 2px; }
-    .hosts p { margin-top: 18px; }
-
-    /* RSVP */
-    .rsvp { background: var(--ink); color: var(--frost); padding: clamp(64px, 9vw, 112px) 0; }
-    .rsvp-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
-    .rsvp h2 { color: var(--paper); }
-    .rsvp p { margin-top: 16px; }
-    .rsvp .aside { margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(201,212,220,0.3); font-size: 0.98rem; }
-    .rsvp .aside a { color: #F0866F; }
-    .rsvp .aside a:hover { color: var(--paper); }
-    form.rsvp-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-    .field { display: flex; flex-direction: column; gap: 6px; }
-    .field.full { grid-column: 1 / -1; }
-    .field label { font-weight: 600; color: var(--paper); font-size: 0.95rem; }
-    .field label small { font-weight: 400; color: var(--frost); }
-    .field input, .field select {
-      font: inherit; font-size: 1rem; color: var(--ink);
-      background: var(--paper); border: 2px solid var(--paper); border-radius: 4px;
-      min-height: 48px; padding: 10px 12px; width: 100%;
-    }
-    .field input:focus, .field select:focus { outline: 3px solid var(--coral); outline-offset: 1px; }
-    .check { grid-column: 1 / -1; display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; font-size: 0.95rem; }
-    .check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--coral); }
-    .form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 4px; }
-    .form-foot .btn { min-width: 200px; }
-    .form-status { font-size: 0.98rem; color: var(--paper); }
-    .form-status.error { color: #F0866F; }
-    .hidden { position: absolute; left: -9999px; }
-    .thanks-box {
-      grid-column: 1 / -1; background: var(--paper); color: var(--slate);
-      padding: 28px; border-top: 6px solid var(--coral);
-    }
-    .thanks-box h3 { font-size: 1.4rem; }
-    .thanks-box p { margin-top: 10px; }
-    .thanks-box .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
-
-    /* Footer */
-    .site-footer { background: var(--paper); padding: 0 0 36px; }
-    .site-footer .shell { display: grid; grid-template-columns: auto 1fr auto; gap: 32px; align-items: center; padding-top: 36px; }
-    .site-footer img { width: 120px; height: auto; }
-    .site-footer p { font-size: 0.95rem; color: var(--muted); }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; margin: 0; padding: 0; }
-    .footer-links a { color: var(--slate); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
-    .footer-links a:hover { color: var(--ember); }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .hero-grid, .about-grid, .hosts-grid, .rsvp-grid { grid-template-columns: 1fr; }
-      .hero-art { max-width: 560px; margin-top: 110px; }
-      .hero-photo { aspect-ratio: 5 / 4; }
-      .cal { grid-template-columns: repeat(3, 1fr); }
-      .speakers-grid { grid-template-columns: 1fr 1fr; }
-      .speakers-grid .pitch { grid-column: 1 / -1; }
-      .photo-row { grid-template-columns: 1fr 1fr; }
-      .site-nav a:not(.btn) { display: none; }
-    }
-    @media (max-width: 640px) {
-      .numbers .shell { grid-template-columns: 1fr; gap: 14px; }
-      .cal { grid-template-columns: repeat(2, 1fr); }
-      .speakers-grid { grid-template-columns: 1fr; }
-      .night-list li { grid-template-columns: 1fr; gap: 4px; }
-      form.rsvp-form { grid-template-columns: 1fr; }
-      .site-footer .shell { grid-template-columns: 1fr; gap: 18px; }
-      .brand span { font-size: 0.95rem; }
-      .next-up .day { font-size: 4.2rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { transition: none !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -383,7 +163,7 @@
         <a href="#about">About</a>
         <a href="#dates">Dates</a>
         <a href="#speakers">Speakers</a>
-        <a href="#photos">Photos</a>
+        <a href="/blog/">Blog</a>
         <a class="btn btn-primary" href="#rsvp">RSVP</a>
       </nav>
     </div>
@@ -459,11 +239,11 @@
           <ol class="night-list">
             <li>
               <div class="t">6:00 PM</div>
-              <div><h3>Check In</h3><p>Scan the QR code at the door and grab a name tag. Write your name and what you do so people know who to talk to.</p></div>
+              <div><h3>Check In</h3><p>Scan the QR code at the door and grab a name tag. Write your name, what you do and one thing you're looking for, like a new job, a mentor or a running buddy. It gives people an easy way to start talking.</p></div>
             </li>
             <li>
               <div class="t">6:00 to 7:00</div>
-              <div><h3>Meet People</h3><p>Grab a drink and start talking. Came alone? Find one of the hosts and we'll introduce you around.</p></div>
+              <div><h3>Meet People</h3><p>Grab a drink and start talking. Most people come solo, so you won't be the only one. Find one of the hosts and we'll introduce you around. Bringing a friend? Great, just split up once you're inside.</p></div>
             </li>
             <li>
               <div class="t">Speaker Months</div>
@@ -553,6 +333,49 @@
       </div>
     </section>
 
+    <section class="faq" id="faq">
+      <div class="shell faq-grid">
+        <div>
+          <h2>Questions People Ask</h2>
+          <p style="margin-top:20px">Something we didn't cover? Ask us on <a href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Meetup</a> or find one of us at the next meetup.</p>
+        </div>
+        <div>
+          <details>
+            <summary>Who is Upward Denver for?</summary>
+            <p>People early in their careers, mostly in their 20s and early 30s, in any industry. New to Denver or born here, first job or third, you&#x27;ll fit in.</p>
+          </details>
+          <details>
+            <summary>How much does it cost?</summary>
+            <p>Nothing. Upward is free to attend. You pay for your own drinks.</p>
+          </details>
+          <details>
+            <summary>Do I need to bring someone?</summary>
+            <p>No. Most people come solo. Find one of the hosts when you get there and we&#x27;ll introduce you to a few people. If you want to bring a friend, go for it.</p>
+          </details>
+          <details>
+            <summary>What should I wear?</summary>
+            <p>Whatever you wore to work. Most people come straight from the office, so anything from jeans to a suit is normal.</p>
+          </details>
+          <details>
+            <summary>Can I promote my business?</summary>
+            <p>Tell people what you do, but don&#x27;t pitch. Our one rule is no soliciting or hard selling, because nobody wants to be sold to at a happy hour.</p>
+          </details>
+          <details>
+            <summary>Is there a speaker every month?</summary>
+            <p>Not every month. Some months have a 20-minute fireside chat with a Denver professional, and others are just a social. Each event listing says which one it is.</p>
+          </details>
+          <details>
+            <summary>Where do I park?</summary>
+            <p>Street parking around RiNo can fill up after work, so give yourself a few extra minutes or grab a rideshare. Each event listing has the exact address.</p>
+          </details>
+          <details>
+            <summary>How do I hear about the next one?</summary>
+            <p>RSVP on this page and we&#x27;ll send you new dates and speakers. You can also join our Meetup group. We meet the last Wednesday of every month.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="rsvp" id="rsvp">
       <div class="shell rsvp-grid">
         <div>
@@ -595,6 +418,10 @@
               <option>Other</option>
             </select>
           </div>
+          <div class="field full">
+            <label for="f-guest">Bringing a friend? <small>(optional, their first name)</small></label>
+            <input id="f-guest" name="guest" type="text" autocomplete="off" />
+          </div>
           <label class="check">
             <input type="checkbox" name="text_reminders" value="yes" />
             <span>Text me reminders about Upward meetups. Reply STOP anytime to opt out.</span>
@@ -604,6 +431,26 @@
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </div>
         </form>
+      </div>
+    </section>
+
+    <section class="guides" id="guides">
+      <div class="shell">
+        <h2>Guides for Young Professionals in Denver</h2>
+        <ul class="guide-list">
+          <li>
+            <a class="title" href="/blog/networking-events-denver/">Networking Events in Denver for Young Professionals</a>
+            <p>Which events are built for people early in their careers, what each one is like and how to get more out of any of them.</p>
+          </li>
+          <li>
+            <a class="title" href="/blog/how-to-make-friends-in-denver/">How to Make Friends in Denver</a>
+            <p>Why it takes longer than you'd think, where people actually meet and how to turn a good conversation into a friend.</p>
+          </li>
+          <li>
+            <a class="title" href="/blog/social-clubs-denver/">Social Clubs in Denver: Free and Paid</a>
+            <p>Members clubs, membership communities and free meetup groups, with what each costs and who it suits.</p>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
@@ -617,6 +464,7 @@
       <p>A free monthly meetup for young professionals in Denver, Colorado. Last Wednesday of every month, 6 to 8 PM.</p>
       <ul class="footer-links">
         <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="/blog/">Blog</a></li>
         <li><a href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Meetup Group</a></li>
         <li><a href="https://docs.google.com/forms/d/1Hos48xv7CoYZ1MUCW4pGJbwsKL0HqlSqV7I_nSXNI0I/viewform" target="_blank" rel="noopener">Apply to Speak</a></li>
       </ul>
