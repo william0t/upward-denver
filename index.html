@@ -3,6 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-56XCP8C5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
   <title>Upward Denver | Young Professionals Networking in Denver</title>
   <meta name="description" content="A free monthly meetup for Denver's young professionals in RiNo. Last Wednesday of every month, 6 to 8 PM. No sales pitches. RSVP for January 27." />
   <link rel="canonical" href="https://upwarddenver.com/" />
@@ -70,20 +78,6 @@
   }
   </script>
 
-  <!-- Google Analytics: paste the Measurement ID (it starts with G-) between the quotes below. Leave it empty to turn tracking off. -->
-  <script>
-    window.UD_GA_ID = '';
-    if (window.UD_GA_ID) {
-      var gaScript = document.createElement('script');
-      gaScript.async = true;
-      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.UD_GA_ID;
-      document.head.appendChild(gaScript);
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function () { dataLayer.push(arguments); };
-      gtag('js', new Date());
-      gtag('config', window.UD_GA_ID);
-    }
-  </script>
 
   <style>
     @font-face {
@@ -647,7 +641,7 @@
           body: new URLSearchParams(new FormData(form)).toString()
         }).then(function (res) {
           if (!res.ok) throw new Error('Status ' + res.status);
-          if (window.gtag) gtag('event', 'generate_lead', { form_name: 'rsvp', event_date: '2027-01-27' });
+          window.dataLayer = window.dataLayer || []; dataLayer.push({ event: 'rsvp_submit', rsvp_event_date: '2027-01-27' }); if (window.gtag) gtag('event', 'generate_lead', { form_name: 'rsvp', event_date: '2027-01-27' });
           form.innerHTML =
             '<div class="thanks-box" role="status">' +
               '<h3>You\'re on the List for January 27</h3>' +
