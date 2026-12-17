@@ -1,6 +1,8 @@
 // Starting content for the partner hub. Written once, the first time the hub loads.
 // Nothing here is marked done: the hosts check things off themselves.
 export const SEED_VERSION = 1;
+// Bump when the keyword list changes. The hub replaces its stored list once per version.
+export const KEYWORDS_VERSION = 2;
 
 export const CHECKLIST = [
   "Venue confirmed",
@@ -139,6 +141,26 @@ const keywords = [
   { term: "meet people in denver", searches: "30", page: "Making friends guide" },
   { term: "denver networking groups", searches: "30", page: "Networking events guide" },
   { term: "young professionals networking", searches: "30", page: "Home page" },
+  { term: "free things to do in denver", searches: "2,900", page: "Free things to do guide" },
+  { term: "volunteer opportunities denver", searches: "1,900", page: "Volunteer guide" },
+  { term: "denver run clubs", searches: "880", page: "Run clubs guide" },
+  { term: "volunteer denver", searches: "720", page: "Volunteer guide" },
+  { term: "cost of living in denver", searches: "720", page: "Cost of living guide" },
+  { term: "colorado startup week", searches: "720 (peaks in September)", page: "Startup Week guide" },
+  { term: "best neighborhoods in denver", searches: "590", page: "Neighborhoods guide" },
+  { term: "things to do in denver at night", searches: "480", page: "Denver at night guide" },
+  { term: "denver trivia nights", searches: "390", page: "Denver at night guide" },
+  { term: "denver startup week", searches: "320", page: "Startup Week guide" },
+  { term: "living in denver", searches: "260", page: "Cost of living and neighborhoods guides" },
+  { term: "elevator pitch", searches: "22,200 (US)", page: "Elevator pitch guide" },
+  { term: "elevator pitch examples", searches: "8,100 (US)", page: "Elevator pitch guide" },
+  { term: "linkedin headline examples", searches: "2,900 (US)", page: "LinkedIn headline guide" },
+  { term: "how to network", searches: "2,400 (US)", page: "How to network guide" },
+  { term: "informational interview questions", searches: "1,600 (US)", page: "Informational interview guide" },
+  { term: "how to find a mentor", searches: "1,300 (US)", page: "Mentor guide" },
+  { term: "how to ask someone to be your mentor", searches: "260 (US)", page: "Mentor guide" },
+  { term: "networking questions to ask", searches: "210 (US)", page: "How to network guide" },
+  { term: "networking follow up email", searches: "110 (US)", page: "How to network guide" },
 ];
 
 export const seed = { events, ideas, tasks, updates, keywords };

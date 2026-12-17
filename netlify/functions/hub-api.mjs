@@ -2,7 +2,7 @@
 import {
   PEOPLE, COLLECTIONS, HttpError, hubStore, mutate, readJSON, newId, now, clip, displayName,
 } from "../lib/hub-store.mjs";
-import { seed, SEED_VERSION, CHECKLIST } from "../lib/hub-seed.mjs";
+import { seed, SEED_VERSION, KEYWORDS_VERSION, CHECKLIST } from "../lib/hub-seed.mjs";
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const ENUMS = {
@@ -69,7 +69,15 @@ function pick(col, body) {
   return out;
 }
 
+async function ensureKeywords(store) {
+  const kv = await store.get("meta/keywords-version", { type: "json" });
+  if (kv && kv.version >= KEYWORDS_VERSION) return;
+  await store.setJSON("meta/keywords", seed.keywords);
+  await store.setJSON("meta/keywords-version", { version: KEYWORDS_VERSION, at: now() });
+}
+
 async function ensureSeed(store) {
+  await ensureKeywords(store);
   const done = await store.get("meta/seed", { type: "json" });
   if (done) return;
   const byId = (list) => Object.fromEntries(list.map((r) => [r.id, r]));

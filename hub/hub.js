@@ -631,7 +631,7 @@ function updatesPage() {
     </section>
     <section class="sheet">
       <h2>Search Terms We're Targeting</h2>
-      <p class="muted small" style="margin-bottom:12px">Monthly Google searches in Colorado (December 2026), and the page on our site built to show up for each.</p>
+      <p class="muted small" style="margin-bottom:12px">Monthly Google searches in Colorado (December 2026), or across the US where it says (US), and the page on our site built to show up for each.</p>
       <div style="overflow-x:auto">
         <table class="kw">
           <thead><tr><th scope="col">Search Term</th><th scope="col">Monthly Searches</th><th scope="col">Our Page</th></tr></thead>
