@@ -295,6 +295,8 @@ form.rsvp-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--coral); }
 .form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 4px; }
 .form-foot .btn { min-width: 200px; }
+.rsvp-embed { min-height: 622px; }
+.rsvp-embed iframe { display: block; }
 .form-status { font-size: 0.98rem; color: var(--paper); }
 .form-status.error { color: #F0866F; }
 .hidden { position: absolute; left: -9999px; }

@@ -372,53 +372,27 @@
           <p class="aside">Rather use Meetup? <a href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Join the Upward Denver Meetup group</a>.</p>
         </div>
 
-        <form class="rsvp-form" name="rsvp" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company-website" id="rsvp-form">
-          <input type="hidden" name="form-name" value="rsvp" />
-          <input type="hidden" name="event" value="2027-01-27" />
-          <p class="hidden"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off" /></label></p>
-
-          <div class="field">
-            <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required />
-          </div>
-          <div class="field">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required />
-          </div>
-          <div class="field">
-            <label for="f-phone">Phone <small>(for a text reminder)</small></label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" />
-          </div>
-          <div class="field">
-            <label for="f-role">What do you do?</label>
-            <input id="f-role" name="role" type="text" placeholder="Job title or industry" required />
-          </div>
-          <div class="field full">
-            <label for="f-source">How did you hear about Upward?</label>
-            <select id="f-source" name="source" required>
-              <option value="">Choose one</option>
-              <option>LinkedIn</option>
-              <option>Meetup</option>
-              <option>A friend or coworker</option>
-              <option>Instagram</option>
-              <option>Luma or Eventbrite</option>
-              <option>Google</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="field full">
-            <label for="f-guest">Bringing a friend? <small>(optional, their first name)</small></label>
-            <input id="f-guest" name="guest" type="text" autocomplete="off" />
-          </div>
-          <label class="check">
-            <input type="checkbox" name="text_reminders" value="yes" />
-            <span>Text me reminders about Upward meetups. Reply STOP anytime to opt out.</span>
-          </label>
-          <div class="form-foot">
-            <button class="btn btn-primary" type="submit">RSVP</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </div>
-        </form>
+        <div class="rsvp-embed">
+          <iframe
+            src="https://links.williamandfriends.com/widget/form/Ed1AsO1LwT3IMJfHakiZ"
+            style="width:100%;height:622px;border:none;border-radius:8px"
+            id="inline-Ed1AsO1LwT3IMJfHakiZ"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Sign Up Form"
+            data-height="622"
+            data-layout-iframe-id="inline-Ed1AsO1LwT3IMJfHakiZ"
+            data-form-id="Ed1AsO1LwT3IMJfHakiZ"
+            data-cookie-consent="true"
+            data-cookie-consent-provider="auto"
+            title="RSVP for Upward Denver">
+          </iframe>
+        </div>
       </div>
     </section>
 
@@ -515,40 +489,7 @@
       move();
     })();
 
-    (function () {
-      var form = document.getElementById('rsvp-form');
-      var status = document.getElementById('form-status');
-      if (!form || !window.fetch) return;
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        if (!form.checkValidity()) { form.reportValidity(); return; }
-        var button = form.querySelector('button[type="submit"]');
-        button.disabled = true;
-        status.className = 'form-status';
-        status.textContent = 'Sending...';
-        fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(new FormData(form)).toString()
-        }).then(function (res) {
-          if (!res.ok) throw new Error('Status ' + res.status);
-          window.dataLayer = window.dataLayer || []; dataLayer.push({ event: 'rsvp_submit', rsvp_event_date: '2027-01-27' }); if (window.gtag) gtag('event', 'generate_lead', { form_name: 'rsvp', event_date: '2027-01-27' });
-          form.innerHTML =
-            '<div class="thanks-box" role="status">' +
-              '<h3>You\'re on the List for January 27</h3>' +
-              '<p>See you at Number 38, lounge side, inside to the left. Bring a friend if you want.</p>' +
-              '<div class="actions">' +
-                '<a class="btn btn-primary" href="' + document.querySelector('.next-up .btn-ghost').href + '" target="_blank" rel="noopener">Add to Google Calendar</a>' +
-                '<a class="btn btn-ghost" href="/assets/upward-denver-2027-01-27.ics" download>Apple or Outlook Calendar</a>' +
-              '</div>' +
-            '</div>';
-        }).catch(function () {
-          button.disabled = false;
-          status.className = 'form-status error';
-          status.textContent = "That didn't go through. Check your connection and try again, or RSVP on Meetup.";
-        });
-      });
-    })();
   </script>
+  <script src="https://links.williamandfriends.com/js/form_embed.js"></script>
 </body>
 </html>
