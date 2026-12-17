@@ -10,7 +10,7 @@ const ENUMS = {
   ideaStage: ["New", "Discussing", "Doing", "Parked", "Done"],
   ideaCategory: ["Marketing", "Event Format", "Partnerships", "Operations", "Speaker", "Venue", "Other"],
   taskStatus: ["Open", "Done"],
-  owners: [...PEOPLE, "Unassigned"],
+  owners: [...PEOPLE, "Group", "Unassigned"],
   updateArea: ["Website", "SEO", "Marketing", "Operations", "Event"],
 };
 

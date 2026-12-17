@@ -94,7 +94,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="shell">
       <a class="brand" href="/" aria-label="Upward Denver home">
         <img src="/assets/img/logo-mark.png" alt="" width="46" height="31" />
@@ -235,20 +235,77 @@
     </article>
   </main>
 
+  <section class="cta-band" aria-labelledby="cta-band-title">
+    <img class="cta-band-photo" src="/assets/img/bar-improper-city.webp" width="1000" height="1333" alt="" loading="lazy" decoding="async" />
+    <div class="shell cta-band-inner">
+      <svg class="rise draw" viewBox="0 0 320 44" aria-hidden="true" focusable="false"><path class="rise-line" d="M4 38 C40 37 62 30 92 31 C122 32 132 22 160 21 C190 20 204 13 232 12 C258 11 276 8 298 7" pathLength="1"/><circle class="rise-dot" cx="306" cy="7" r="5"/></svg>
+      <h2 id="cta-band-title">See You on the Last Wednesday</h2>
+      <p>Next up: Wednesday, January 27, 6 to 8 PM at Number 38 in RiNo. It's free, and most people come solo.</p>
+      <div class="cta-band-actions">
+        <a class="btn btn-primary" href="/#rsvp">RSVP for January 27</a>
+        <a class="btn btn-outline-light" href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Join the Meetup Group</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="site-footer">
-    <svg class="ridge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-      <path d="M0 0 L1440 0 L1440 22 L1350 40 L1240 18 L1130 46 L1020 24 L930 52 L820 20 L720 44 L610 16 L520 38 L400 12 L300 42 L190 20 L90 46 L0 26 Z" fill="#26313A" />
-    </svg>
+    <svg class="footer-waves draw" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="wave-a" d="M0 52 C120 30 220 70 360 50 C500 30 600 66 740 46 C880 26 980 64 1120 44 C1240 28 1340 54 1440 40" pathLength="1"/><path class="wave-b" d="M0 62 C140 48 230 78 380 58 C520 40 640 76 780 56 C920 36 1020 72 1160 52 C1280 38 1360 60 1440 50" pathLength="1"/></svg>
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/" aria-label="Upward Denver home">
+          <img src="/assets/img/logo-mark.png" alt="" width="46" height="31" loading="lazy" />
+          <span>Upward <b>Denver</b></span>
+        </a>
+        <p>A free monthly meetup for young professionals in Denver, Colorado.</p>
+        <p class="footer-where">Most months at Number 38<br />3560 Chestnut Pl, Denver, CO 80216</p>
+        <a class="arrow-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Number+38+3560+Chestnut+Pl+Denver+CO+80216" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+      <nav class="footer-col" aria-label="Meetups">
+        <h2>Meetups</h2>
+        <ul>
+          <li><a href="/#rsvp">RSVP</a></li>
+          <li><a href="/#dates">2027 Dates</a></li>
+          <li><a href="/#speakers">Past Speakers</a></li>
+          <li><a href="https://docs.google.com/forms/d/1Hos48xv7CoYZ1MUCW4pGJbwsKL0HqlSqV7I_nSXNI0I/viewform" target="_blank" rel="noopener">Apply to Speak</a></li>
+          <li><a href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Meetup Group</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Guides">
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="/blog/">All 15 Guides</a></li>
+          <li><a href="/blog/networking-events-denver/">Networking Events in Denver</a></li>
+          <li><a href="/blog/how-to-make-friends-in-denver/">Making Friends in Denver</a></li>
+          <li><a href="/blog/free-things-to-do-in-denver/">Free Things to Do in Denver</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>When</h2>
+        <dl class="footer-when">
+          <div><dt>Day</dt><dd>Last Wednesday</dd></div>
+          <div><dt>Time</dt><dd>6 to 8 PM</dd></div>
+          <div><dt>Cost</dt><dd>Free</dd></div>
+        </dl>
+        <p class="footer-note">Drinks are on you. Each event listing has the exact spot.</p>
+      </div>
+    </div>
     <div class="shell">
-      <img src="/assets/img/logo-full.png" width="480" height="448" alt="Upward Denver" loading="lazy" />
-      <p>A free monthly meetup for young professionals in Denver, Colorado. Last Wednesday of every month, 6 to 8 PM.</p>
-      <ul class="footer-links">
-        <li><a href="/#rsvp">RSVP</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="https://www.meetup.com/denver-young-professionals-meetup-group-wdhksqvc/" target="_blank" rel="noopener">Meetup Group</a></li>
-        <li><a href="https://docs.google.com/forms/d/1Hos48xv7CoYZ1MUCW4pGJbwsKL0HqlSqV7I_nSXNI0I/viewform" target="_blank" rel="noopener">Apply to Speak</a></li>
-      </ul>
+      <div class="footer-map">
+        <iframe src="https://www.google.com/maps?q=Number+38,+3560+Chestnut+Pl,+Denver,+CO+80216&amp;z=15&amp;output=embed" title="Map of Number 38 in RiNo, where Upward Denver meets most months" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-card">
+          <strong>Number 38</strong>
+          <span>3560 Chestnut Pl, Denver</span>
+          <a class="arrow-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Number+38+3560+Chestnut+Pl+Denver+CO+80216" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="shell">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Upward Denver</span>
+        <a href="#top">Back to Top</a>
+      </div>
     </div>
   </footer>
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

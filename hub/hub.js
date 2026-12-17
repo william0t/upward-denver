@@ -179,7 +179,7 @@ function homePage() {
   }
 
   const open = state.data.tasks.filter((t) => t.status === 'Open');
-  const mine = me ? open.filter((t) => t.owner === me) : [];
+  const mine = me ? open.filter((t) => t.owner === me || t.owner === 'Group') : [];
   const unassigned = open.filter((t) => t.owner === 'Unassigned').length;
   const t = todayISO();
   const taskList = me
@@ -574,6 +574,7 @@ function tasksPage() {
   } else {
     PEOPLE.forEach((p) => groups.push([p, open.filter((t) => t.owner === p)]));
   }
+  groups.push(['Group (All Three of Us)', open.filter((t) => t.owner === 'Group')]);
   groups.push(['Needs an Owner', open.filter((t) => t.owner === 'Unassigned')]);
   return `
     <div class="page-head">
