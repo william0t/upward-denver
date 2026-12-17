@@ -114,10 +114,10 @@ p { margin: 0; max-width: 62ch; }
 .next-up .actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .cal-alt { grid-column: 1 / -1; margin-top: 12px; font-size: 0.92rem; color: var(--muted); }
 
-.hero-art { position: relative; margin-top: 8px; }
+.hero-art { position: relative; align-self: end; }
 .hero-photo {
   position: relative; z-index: 1;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   clip-path: polygon(0% 16%, 9% 9%, 15% 14%, 26% 3%, 34% 12%, 42% 6%, 50% 0%, 58% 8%, 66% 4%, 75% 13%, 84% 5%, 92% 11%, 100% 6%, 100% 100%, 0% 100%);
   background: var(--ink);
 }
