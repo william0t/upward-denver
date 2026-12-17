@@ -114,12 +114,7 @@ p { margin: 0; max-width: 62ch; }
 .next-up .actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .cal-alt { grid-column: 1 / -1; margin-top: 12px; font-size: 0.92rem; color: var(--muted); }
 
-.hero-art { position: relative; margin-top: clamp(96px, 11vw, 150px); }
-.hero-rays {
-  position: absolute; left: 50%; bottom: calc(100% - 120px);
-  width: 122%; height: auto; transform: translateX(-50%);
-  z-index: 0; pointer-events: none;
-}
+.hero-art { position: relative; margin-top: 8px; }
 .hero-photo {
   position: relative; z-index: 1;
   aspect-ratio: 4 / 5;
@@ -264,7 +259,7 @@ form.rsvp-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid, .about-grid, .hosts-grid, .rsvp-grid { grid-template-columns: 1fr; }
-  .hero-art { max-width: 560px; margin-top: 110px; }
+  .hero-art { max-width: 560px; margin-top: 36px; }
   .hero-photo { aspect-ratio: 5 / 4; }
   .cal { grid-template-columns: repeat(3, 1fr); }
   .speakers-grid { grid-template-columns: 1fr 1fr; }
