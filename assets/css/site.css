@@ -556,3 +556,32 @@ html.night-ready .night-step.is-on { opacity: 1; }
 .blog-filter button:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
 .blog-section[hidden] { display: none; }
 .blog-section:first-of-type .blog-group, .blog-filter + .blog-section .blog-group { margin-top: 0; }
+
+/* Blog images */
+.article .post-hero { margin: 0 0 36px; }
+.article .post-hero img, .article .post-fig img, .article .share-card img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 628; object-fit: cover; border-radius: 12px; background: var(--sky); }
+.article .post-fig { margin: 20px 0 26px; }
+.article .share-card { margin: 18px 0 24px; }
+.article .share-card figcaption a { color: var(--ember); font-weight: 700; }
+.article .cta-photo a { display: block; border-radius: 12px; }
+.article .cta-photo a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+.article .cta-photo figcaption a { display: inline; color: var(--ember); font-weight: 700; }
+.also-read { margin: 32px 0 8px; padding: 20px 24px; background: var(--sky); border-left: 6px solid var(--coral); }
+.also-read strong { display: block; color: var(--ink); font-stretch: var(--wide); font-weight: 800; font-size: 1.05rem; }
+.also-read ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.also-read li { margin: 0; }
+.also-read a { color: var(--ink); font-weight: 650; }
+.also-read a:hover { color: var(--ember); }
+
+/* Blog index thumbnails */
+.blog-list li { display: grid; grid-template-columns: 240px 1fr; column-gap: 28px; align-items: start; }
+.blog-list li > :not(.thumb) { grid-column: 2; }
+.blog-list .thumb { grid-row: 1 / span 3; display: block; border-radius: 10px; overflow: hidden; }
+.blog-list .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 628; object-fit: cover; transition: transform 0.3s ease; }
+.blog-list li:hover .thumb img { transform: scale(1.03); }
+@media (max-width: 640px) {
+  .blog-list li { grid-template-columns: 1fr; }
+  .blog-list li > :not(.thumb) { grid-column: 1; }
+  .blog-list .thumb { grid-row: auto; margin-bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .blog-list .thumb img { transition: none; } }

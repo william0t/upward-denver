@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://upwarddenver.com/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://upwarddenver.com/blog/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/networking-events-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/how-to-make-friends-in-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/social-clubs-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/free-things-to-do-in-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/volunteer-opportunities-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/denver-run-clubs/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/cost-of-living-in-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/best-neighborhoods-in-denver/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/things-to-do-in-denver-at-night/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/colorado-startup-week/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/elevator-pitch-examples/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/how-to-network/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/linkedin-headline-examples/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/informational-interview-questions/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://upwarddenver.com/blog/how-to-find-a-mentor/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://upwarddenver.com/blog/networking-events-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/networking-events-denver/networking-events-denver-bar-crowd.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/how-to-make-friends-in-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/how-to-make-friends-in-denver/friends-hiking-together.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/social-clubs-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/social-clubs-denver/social-club-dinner-party.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/free-things-to-do-in-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/free-things-to-do-in-denver/denver-city-park-sunset-skyline.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/volunteer-opportunities-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/volunteer-opportunities-denver/volunteers-sorting-donations.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/denver-run-clubs/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/denver-run-clubs/denver-run-clubs-group-run.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/cost-of-living-in-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/cost-of-living-in-denver/denver-skyline-cost-of-living.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/best-neighborhoods-in-denver/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/best-neighborhoods-in-denver/best-neighborhoods-in-denver-skyline.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/things-to-do-in-denver-at-night/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/things-to-do-in-denver-at-night/denver-union-station-at-night.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/colorado-startup-week/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/colorado-startup-week/colorado-startup-week-audience.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/elevator-pitch-examples/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/elevator-pitch-examples/elevator-pitch-examples-introduction.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/how-to-network/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/how-to-network/how-to-network-event.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/linkedin-headline-examples/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/linkedin-headline-examples/linkedin-headline-examples-laptop.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/informational-interview-questions/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/informational-interview-questions/informational-interview-questions-coffee.jpg</image:loc></image:image></url>
+  <url><loc>https://upwarddenver.com/blog/how-to-find-a-mentor/</loc><lastmod>2026-12-16</lastmod><image:image><image:loc>https://upwarddenver.com/assets/img/blog/how-to-find-a-mentor/how-to-find-a-mentor-laptop.jpg</image:loc></image:image></url>
 </urlset>
