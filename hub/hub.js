@@ -148,7 +148,7 @@ function homePage() {
     const done = doneCount(ev);
     const total = ev.checklist.length || 1;
     next = `
-      <section class="sheet" aria-labelledby="next-title">
+      <section class="sheet next-sheet" aria-labelledby="next-title">
         <div class="next">
           <div class="big-date" aria-hidden="true">${esc(String(asDate(ev.date).getDate()))}<small>${esc(fmt(ev.date, { month: 'long' }))}</small></div>
           <div>
@@ -642,6 +642,24 @@ function updatesPage() {
 }
 
 /* ---------- Render and routing ---------- */
+// Moves each page's heading into a dark band with the mountain edge, the same look as the website.
+const RIDGE = '<svg class="ridge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0 L1440 0 L1440 22 L1350 40 L1240 18 L1130 46 L1020 24 L930 52 L820 20 L720 44 L610 16 L520 38 L400 12 L300 42 L190 20 L90 46 L0 26 Z" fill="#26313A" /></svg>';
+function liftHeading() {
+  const page = app.querySelector('.page');
+  const head = page && page.querySelector(':scope > .page-head, :scope > .event-hero');
+  if (!head) return;
+  const band = document.createElement('div');
+  band.className = 'head-band';
+  const inner = document.createElement('div');
+  inner.className = 'head-inner';
+  const back = head.previousElementSibling;
+  if (back && back.matches('p.small')) inner.appendChild(back);
+  inner.appendChild(head);
+  band.appendChild(inner);
+  band.insertAdjacentHTML('beforeend', RIDGE);
+  app.insertBefore(band, page);
+}
+
 function render() {
   if (!state.data) return;
   const [a, b] = state.route;
@@ -664,6 +682,7 @@ function render() {
   else html = '<div class="sheet"><p class="empty">That page doesn\'t exist. <a href="#/">Go to the hub home</a>.</p></div>';
 
   app.innerHTML = `<div class="page">${html}</div>`;
+  liftHeading();
 
   if ((a === 'events' && b) || (a === 'checkin' && b)) {
     if (state.rsvps[b]) paintRsvpViews(b);
