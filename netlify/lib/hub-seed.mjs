@@ -44,7 +44,7 @@ function event(date, title, venue, address, hook, notes = "") {
 
 const events = [
   event("2027-01-27", "January Meetup", "Number 38", "3560 Chestnut Pl, lounge side, inside to the left",
-    "New Year goals night + LinkedIn bingo",
+    "New Year goals night",
     "Confirm Number 38 is still free for Q1. The website already lists Number 38 for this date."),
   event("2027-02-24", "February Meetup", "Number 38 (to confirm)", "3560 Chestnut Pl", "Speaker month + headshot station",
     "Start the bring-a-friend perk this month if the venue agrees to drink tickets."),
@@ -69,7 +69,7 @@ const ideas = [
   idea("Get into alumni group roundups", "DU, CU Denver and CU Boulder alumni networks. Ask to be included in their event roundups.", "Partnerships"),
   idea("Give every month a hook in the title", "Not 'September Happy Hour.' Try 'Upward Denver: Buying a Home in Your 20s' or 'LinkedIn Headline Rewrites + Happy Hour.'", "Event Format"),
   idea("Headshot station month", "A photographer takes free headshots. They get leads, attendees get a headshot, and it's a reason to show up.", "Event Format"),
-  idea("LinkedIn IRL bingo or green flag / red flag name tags", "A light game that gives people an easy way to start talking.", "Event Format"),
+  idea("Green flag / red flag name tags", "Name tags with one thing you are into and one harmless pet peeve. Gives people an easy way to start talking without a game.", "Event Format"),
   idea("Hot seat: 60-second asks", "A few people each get 60 seconds to ask for something (a job, a client, a cofounder) and the room offers intros.", "Event Format"),
   idea("Run club co-host once a quarter", "A short Wednesday run that ends at the venue. Run clubs are already where Denver's 20-somethings meet.", "Partnerships"),
   idea("Bring-a-friend drink ticket", "You and your friend each get a drink ticket. Ask the venue to cover it or find a sponsor.", "Event Format"),

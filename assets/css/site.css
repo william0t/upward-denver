@@ -356,3 +356,10 @@ form.rsvp-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .blog-list .date { display: block; margin-top: 8px; font-size: 0.92rem; color: var(--muted); }
 
 .article .shell > figure:first-child { margin-top: 0; }
+.blog-group { margin: 48px 0 8px; font-size: clamp(1.4rem, 2.6vw, 1.8rem); }
+.blog-group:first-child { margin-top: 0; }
+.all-guides { margin-top: 32px; font-weight: 700; }
+.all-guides a { color: var(--ink); }
+.all-guides a:hover { color: var(--ember); }
+.article .blog-list { padding-left: 0; }
+.article .blog-list li { margin-top: 0; }
