@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Upward Denver//Meetups//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:upward-denver-2027-01-27@upwarddenver.com
+DTSTAMP:20261216T220000Z
+DTSTART:20270128T010000Z
+DTEND:20270128T030000Z
+SUMMARY:Upward Denver January Meetup
+LOCATION:Number 38\, 3560 Chestnut Pl\, Denver\, CO
+DESCRIPTION:Free monthly meetup for Denver's young professionals. Lounge side\, inside to the left. https://upwarddenver.com
+URL:https://upwarddenver.com
+END:VEVENT
+END:VCALENDAR
