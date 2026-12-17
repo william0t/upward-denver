@@ -229,7 +229,7 @@ function homePage() {
         </section>
         <section class="sheet">
           <div class="sheet-head"><h2>Top Ideas</h2><a class="small" href="#/ideas">All ideas</a></div>
-          ${ideas.length ? `<ul class="rows">${ideas.map((i) => `<li><a href="#/ideas">${esc(i.title)}</a><div class="tag">${plural(voteCount(i), 'vote')}, ${plural((i.comments || []).length, 'comment')}</div></li>`).join('')}</ul>` : '<p class="empty">No open ideas.</p>'}
+          ${ideas.length ? `<ul class="rows">${ideas.map((i) => `<li><a href="#/ideas/${esc(i.id)}">${esc(i.title)}</a><div class="tag">${plural(voteCount(i), 'vote')}, ${plural((i.comments || []).length, 'comment')}</div></li>`).join('')}</ul>` : '<p class="empty">No open ideas.</p>'}
         </section>
       </div>
     </div>`;
@@ -494,7 +494,7 @@ function ideaRow(i) {
           <strong>${voteCount(i)}</strong><span>${voted ? 'Voted' : 'Vote'}</span>
         </button>
         <div>
-          <button class="idea-title" data-action="toggle-open" data-key="${key}" aria-expanded="${Boolean(isOpen)}">${esc(i.title)}</button>
+          <button class="idea-title" id="idea-${esc(i.id)}" data-action="toggle-open" data-key="${key}" aria-expanded="${Boolean(isOpen)}">${esc(i.title)}</button>
           <div class="idea-meta">
             ${statusDot(i.stage)}
             <span class="tag">${esc(i.category)}</span>
@@ -502,6 +502,8 @@ function ideaRow(i) {
             <span class="tag">${plural((i.comments || []).length, 'comment')}</span>
             ${voters.length ? `<span class="tag">Votes: ${esc(voters.join(', '))}</span>` : ''}
           </div>
+          ${isOpen ? '' : `<p class="idea-preview">${esc(i.body || 'No details yet.')}</p>`}
+          <button class="link-btn see-more" data-action="toggle-open" data-key="${key}" aria-expanded="${Boolean(isOpen)}">${isOpen ? 'Hide Details' : 'See More Details'}</button>
           ${isOpen ? `
             <div class="idea-body">
               ${state.open['edit-' + i.id] ? `
@@ -683,8 +685,10 @@ function onRoute() {
   const [a, b] = state.route;
   if ((a === 'events' || a === 'checkin') && b) delete state.rsvps[b];
   if (a === 'checkin' && b) state.poll = setInterval(() => { if (!document.hidden) loadRsvps(b, true); }, 15000);
+  if (a === 'ideas' && b) { state.open['idea-' + b] = true; state.ideaFilter = 'All'; }
   render();
   if (now !== prev) app.focus({ preventScroll: true });
+  if (a === 'ideas' && b) document.getElementById('idea-' + b)?.scrollIntoView({ block: 'center' });
 }
 
 /* ---------- Person picker ---------- */
